@@ -1,0 +1,48 @@
+/* CRM Sync Integration Admin UI Enhancements */
+.crm-sync-animated-form {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 24px rgba(0,160,210,0.12);
+    padding: 32px 30px 24px 30px;
+    max-width: 600px;
+    margin: 32px auto;
+    opacity: 1;
+    transition: all 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+.crm-sync-animated-form h1 {
+    color: #00a0d2;
+    font-size: 2em;
+    margin-bottom: 18px;
+}
+.crm-sync-animated-form input[type="text"],
+.crm-sync-animated-form textarea,
+.crm-sync-animated-form select {
+    border-radius: 6px;
+    border: 1px solid #ccd0d4;
+    padding: 10px;
+    width: 100%;
+    font-size: 1em;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 4px rgba(0,160,210,0.06);
+    transition: border-color 0.3s;
+}
+.crm-sync-animated-form input[type="text"]:focus,
+.crm-sync-animated-form textarea:focus,
+.crm-sync-animated-form select:focus {
+    border-color: #00a0d2;
+    outline: none;
+}
+.crm-sync-animated-form .button-primary {
+    background: linear-gradient(90deg, #00a0d2 0%, #008ec2 100%);
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    padding: 12px 32px;
+    box-shadow: 0 2px 8px rgba(0,160,210,0.09);
+    transition: all 0.25s cubic-bezier(.68,-0.55,.27,1.55);
+}
+.crm-sync-animated-form .button-primary:hover {
+    background: linear-gradient(90deg, #008ec2 0%, #00a0d2 100%);
+    box-shadow: 0 4px 16px #00a0d2;
+    transform: scale(1.07);
+}
